@@ -50,5 +50,4 @@ https://www.linkedin.com/in/karthik-madireddy-921273501
 GitHub:
 https://github.com/madireddykarthik3-hub
 
-Email:
-madireddykarthik3@gmail.com
+
